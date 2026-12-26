@@ -31,7 +31,7 @@ Two students learning how transformers work, in public. We work through *Hands-O
 
 ## Results
 
-None yet. Each result goes here with a link to the notebook that produced it.
+- **Chapter 1, Bangla:** given the same 8 requests, Phi-3-mini gave usable answers to all of them in English and to none in Bangla. [Notes](chapters/01/notes.md) and [notebook](chapters/01/experiment-sajirhtml.ipynb).
 
 ## How we work
 
