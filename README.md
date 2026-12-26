@@ -6,8 +6,8 @@ Two students learning how transformers work, in public. We work through *Hands-O
 
 | Stage | Done when | Status |
 |---|---|---|
-| Setup | This repo is online and chapter 1 runs | Not started |
-| Chapters 1–3 | All three done and a topic chosen | Not started |
+| Setup | This repo is online and chapter 1 runs | Done |
+| Chapters 1–3 | All three done and a topic chosen | In progress |
 | Chapters 4–12 | All done, one experiment each | Not started |
 | [GPT from scratch](gpt/README.md) | Both GPTs match Hugging Face's GPT-2 | Not started |
 | [Project](project/README.md) | Demo and write-up are live | Not started |
@@ -16,7 +16,7 @@ Two students learning how transformers work, in public. We work through *Hands-O
 
 | Ch | Topic | Our experiment | Status |
 |---|---|---|---|
-| [1](chapters/01/notes.md) | Introduction to large language models | Prompt Phi-3 in our language or field and record where it fails | Not started |
+| [1](chapters/01/notes.md) | Introduction to large language models | Prompt Phi-3 in our language or field and record where it fails | In progress |
 | [2](chapters/02/notes.md) | Tokens and embeddings | Compare how many tokens a word takes versus plain English | Not started |
 | [3](chapters/03/notes.md) | Inside large language models | Compare the model's top next-token guesses | Not started |
 | [4](chapters/04/notes.md) | Text classification | Classify a public labelled set and keep the score | Not started |
@@ -47,7 +47,7 @@ The book's notebooks live in its [official repository](https://github.com/HandsO
 In Google Colab:
 
 1. Runtime → Change runtime type → **T4 GPU**, runtime version **2026.07** (Python 3.12). Some of the book's pinned versions don't install on Colab's newer default.
-2. The install lines are commented out. Uncomment them, run the cell, then restart the session.
+2. The install lines are commented out. Run them only if the chapter's notes say so or Python reports a missing module, then restart the session.
 3. Save work to Drive, because free sessions disconnect.
 4. Keep API tokens in Colab's Secrets panel, never typed into a notebook.
 

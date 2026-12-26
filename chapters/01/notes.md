@@ -6,11 +6,11 @@
 
 Each of us runs it on a different candidate language or field.
 
+Experiment notebooks: [sajirhtml](experiment-sajirhtml.ipynb)
+
 ## Before you run
 
-_We haven't run any of these fixes yet._
-
-If you see `cannot import name 'EncoderDecoderCache'`, add `peft==0.11.1` to the install line.
+Nothing to install. The book's notebook runs on Colab's preinstalled libraries, so leave the install cell commented out.
 
 ## What we did
 
