@@ -1,0 +1,16 @@
+# The book and papers aren't ours to publish
+*.pdf
+*.epub
+
+# Secrets such as API tokens
+.env
+
+# Python and notebooks
+__pycache__/
+.ipynb_checkpoints/
+
+# Model weights are too big for Git
+*.pt
+*.bin
+*.safetensors
+*.gguf
