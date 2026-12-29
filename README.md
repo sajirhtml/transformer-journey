@@ -17,7 +17,7 @@ Two students learning how transformers work, in public. We work through *Hands-O
 | Ch | Topic | Our experiment | Status |
 |---|---|---|---|
 | [1](chapters/01/notes.md) | Introduction to large language models | Prompt Phi-3 in our language or field and record where it fails | In progress |
-| [2](chapters/02/notes.md) | Tokens and embeddings | Compare how many tokens a word takes versus plain English | Not started |
+| [2](chapters/02/notes.md) | Tokens and embeddings | Compare how many tokens a word takes versus plain English | In progress |
 | [3](chapters/03/notes.md) | Inside large language models | Compare the model's top next-token guesses | Not started |
 | [4](chapters/04/notes.md) | Text classification | Classify a public labelled set and keep the score | Not started |
 | [5](chapters/05/notes.md) | Clustering and topic modeling | Cluster a few hundred documents | Not started |
